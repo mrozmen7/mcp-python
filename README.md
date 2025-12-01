@@ -1,4 +1,8 @@
-# MCP Feed Searcher & PDF Reader
+# MCP Feed Searcher & PDF Reader 
+
+<p align="center">
+  <img src="./assets/mcp.png" alt="MCP Feed Searcher Banner" width="800"/>
+</p>
 
 A Model Context Protocol (MCP) server integrating RSS search + YouTube search + local PDF reading.
 
@@ -46,6 +50,91 @@ A single standardized API between the LLM and your MCP server.
 ---
 
 ## 📁 Project Structure 
-MCP-TUTORIAL/ 
-├── docs/ │
- └── microsoft.pdf ├── Scenario1/ │ └── feed_mcp.py ├── README.md └── venv/
+
+### MCP-TUTORIAL/ 
+ ├── docs/ │
+ └── microsoft.pdf 
+ ├── Scenario1/ │
+ └── feed_mcp.py 
+ ├── README.md └── venv/  
+
+ ## ⚙️ Installation
+
+### 1️⃣ Clone repository
+
+```sh
+git clone <your-repo-url>
+cd MCP-TUTORIAL/Scenario1 
+``` 
+## 2️⃣ Create virtual environment
+
+python3 -m venv venv 
+
+source venv/bin/activate 
+
+## 3️⃣ Install dependencies 
+Bash
+
+pip install fastmcp feedparser PyPDF2 
+
+--- 
+## ▶️ Running the MCP Server
+
+Inside `Scenario1`:
+
+```sh
+python feed_mcp.py 
+
+## ▶️ Running the MCP Server
+
+Inside `Scenario1`:
+
+```sh
+python feed_mcp.py 
+
+```
+## JSON 
+```sh 
+ {
+  "query": "python",
+  "max_results": 3
+} 
+``` 
+
+## 2. YouTube Video Search
+### Search FreeCodeCamp YouTube videos: 
+## JSON
+```sh 
+{
+  "query": "javascript",
+  "max_results": 2
+} 
+``` 
+## 3. PDF Reader 
+
+## JSON 
+```sh 
+{
+  "path": "docs/microsoft.pdf",
+  "max_chars": 2000
+} 
+``` 
+## How Claude Uses Your MCP Tools
+
+### When you type a natural request like:
+
+#### “Read the Microsoft PDF and summarize the first 2 pages.”
+
+#### Claude automatically converts it into an MCP request: 
+##JSON 
+```sh 
+{
+  "path": "docs/microsoft.pdf",
+  "max_chars": 4000
+}
+```
+## 📚 Sources & References
+
+* https://www.youtube.com/watch?v=DosHnyq78xY
+* https://www.youtube.com/watch?v=u1PYSKqfHEw
+* https://www.youtube.com/watch?v=ea2W8logX80
