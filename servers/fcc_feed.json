@@ -1,0 +1,9 @@
+{
+    "name": "fcc_feed",
+    "command": "python",
+    "args": [
+        "feed_mcp.py"
+    ],
+    "env": {},
+    "cwd": "/Users/yvz.o/Developer/MCP-TUTORIAL/Scenario3/feed_mcp.py/"
+}
